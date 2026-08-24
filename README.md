@@ -23,9 +23,9 @@ featureで切り分け、feature内部はclean archtecture x MVVMを組み合わ
 server actionやロジックが散乱しないように、
 - container層
 - presenter層
-- handler層
-に分離し、
-containerで必要なデータやhooks,handlerを用意 -> presenterに委譲 -> presenterは描画のみを行う
+- handler層 <br>
+に分離し、 <br>
+containerで必要なデータやhooks,handlerを用意 -> presenterに委譲 -> presenterは描画のみを行う  <br>
 という流れを作ることで、ロジックとUIを完全に分離する。
 また、serveractionを1つのフォルダにまとめ、serveronlyを付与することでクライアント側への流出も防ぐ。
 
