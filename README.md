@@ -4,7 +4,7 @@
 クライアントから提供される表層的な不満から根本的問題点を導き出し、それを解決するためのUIUXを設計し、実装まで行いました。
 
 # ソフトウェア
-主に学生と授業に関わる業務の効率化を行うソフトウェア
+主に学生と授業に関わる業務の効率化を行うソフトウェア<br>
 Nextjs/typescript/tailwindcss/zustand/tanstack Query/Dexie/IndexedDb/storybook <br>
 firesbase/ <br>
 docker/node.js <br>
