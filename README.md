@@ -5,7 +5,7 @@
 
 # ソフトウェア
 主に学生と授業に関わる業務の効率化を行うソフトウェア
-Nextjs/typescript/tailwindcss/zustand/Dexie/IndexedDb <br>
+Nextjs/typescript/tailwindcss/zustand/tanstack Query/Dexie/IndexedDb/storybook <br>
 firesbase/ <br>
 docker/node.js <br>
 
@@ -22,6 +22,13 @@ OS差や配布障壁が小さいすぐ導入可能なwebアプリ形式に決定
 
 ## アーキテクチャ
 featureで切り分け、feature内部はclean archtecture x MVVMを組み合わせた。
+feature同士を独立させるために、
+- port/
+- internal/ 
+
+を持たせ、feature外部からはport/以下のみ依存できるようにした。
+また、featureの上位層としてintegration層を作り、workflowなどを実装した。
+
 server actionやロジックが散乱しないように、
 - container層
 - presenter層
