@@ -1,12 +1,75 @@
 # 大学の履修・開講計画を支援するWebアプリケーション
+## 概要
 
 本プロジェクトは、学生の成績とカリキュラムをもとに、履修状況の確認、開講科目の検討、時間割の編集をつなぐアプリケーションです。学生・科目・教員・教室の情報を扱い、スペイン語を中心とした業務画面を実装しています。
 
-現行は Next.js / React とブラウザ内DBを中心とした構成です。複雑な業務条件を画面から分離し、次の機能へ展開しています。
+現行は Next.js 16 / TypeScript とブラウザ内DBを中心とした構成です。複雑な業務条件を画面から分離し、次の機能へ展開しています。
 
 - **共通の検索パイプライン**：一覧とDiagramで同じ条件判定を利用。
 - **前提科目の可視化**：科目間の関係と履修の順序を確認。
 - **時間割編集**：教員・教室などの制約を確認しながら配置を調整。
+## アプリ画面
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>開講科目の検討</strong><br>
+      <a href="assets/offering-course.gif"><img src="assets/offering-course.gif" alt="開講科目を検討する操作デモ" width="100%"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>時間割の編集</strong><br>
+      <a href="assets/schedule-builder.gif"><img src="assets/schedule-builder.gif" alt="時間割を編集する操作デモ" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>履修条件・前提科目のつながり</strong><br>
+      <a href="assets/diagram-svgconnection.gif"><img src="assets/diagram-svgconnection.gif" alt="Diagramで科目間の接続を表示するデモ" width="100%"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Diagramの範囲外サポート表示</strong><br>
+      <a href="assets/diagram-outrange.gif"><img src="assets/diagram-outrange.gif" alt="Diagramの範囲外表示のデモ" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>テーブル・ダイアグラム表示切り替え</strong><br>
+      <a href="assets/view-switch_with-filter.gif"><img src="assets/view-switch_with-filter.gif" alt="フィルター条件を保って表示を切り替える操作デモ" width="100%"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>テーブルの絞り込み</strong><br>
+      <a href="assets/table-filter.gif"><img src="assets/table-filter.gif" alt="テーブルをフィルターで絞り込む操作デモ" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>数値条件で絞り込み</strong><br>
+      <a href="assets/table-filter-number.gif"><img src="assets/table-filter-number.gif" alt="数値条件でテーブルを絞り込む操作デモ" width="100%"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>選択肢で絞り込み</strong><br>
+      <a href="assets/table-filter-enum.gif"><img src="assets/table-filter-enum.gif" alt="選択肢でテーブルを絞り込む操作デモ" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>列の表示切り替え</strong><br>
+      <a href="assets/table-hidden.gif"><img src="assets/table-hidden.gif" alt="テーブルの列を非表示にする操作デモ" width="100%"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>ソート変更</strong><br>
+      <a href="assets/table-sort.gif"><img src="assets/table-sort.gif" alt="テーブルのソートを変更するデモ" width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>ピボット表示</strong><br>
+      <a href="assets/table-pivot.gif"><img src="assets/table-pivot.gif" alt="テーブルのピボット表示を操作するデモ" width="100%"></a>
+    </td>
+  </tr>
+</table>
+
+
 
 ## 設計・実装・運用の観点で見る特徴
 
